@@ -1,0 +1,11 @@
+flask
+flask-wtf
+wtforms
+pandas
+numpy
+scikit-learn
+tensorflow
+joblib
+matplotlib
+requests
+jupyter
